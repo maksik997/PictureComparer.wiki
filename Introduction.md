@@ -1,1 +1,1 @@
-Welcome to the PictureComparer wiki!
+`Work in progress`
